@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topsoil Calculator — Cubic Yards, Bags & Settling Allowance</title>
+  <meta name="description" content="Free topsoil calculator for lawns, garden beds and raised beds. Enter area and depth in inches to get cubic yards, bags, weight and a settling allowance.">
+  <link rel="canonical" href="https://www.cubicyardhub.com/topsoil-calculator">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cubic Yard Hub">
+  <meta property="og:url" content="https://www.cubicyardhub.com/topsoil-calculator">
+  <meta property="og:title" content="Topsoil Calculator — Cubic Yards, Bags &amp; Settling Allowance">
+  <meta property="og:description" content="Free topsoil calculator for lawns, garden beds and raised beds. Enter area and depth in inches to get cubic yards, bags, weight and a settling allowance.">
+  <meta property="og:image" content="https://www.cubicyardhub.com/og-image.png">
+  <meta property="og:image:secure_url" content="https://www.cubicyardhub.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cubic Yard Calculator — CubicYardHub">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://www.cubicyardhub.com/topsoil-calculator">
+  <meta name="twitter:title" content="Topsoil Calculator — Cubic Yards, Bags &amp; Settling Allowance">
+  <meta name="twitter:description" content="Free topsoil calculator for lawns, garden beds and raised beds. Enter area and depth in inches to get cubic yards, bags, weight and a settling allowance.">
+  <meta name="twitter:image" content="https://www.cubicyardhub.com/og-image.png">
+  <meta name="twitter:image:alt" content="Cubic Yard Calculator — CubicYardHub">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.cubicyardhub.com/topsoil-calculator#app",
+      "name": "Topsoil Calculator \u2014 Cubic Yards, Bags & Settling Allowance",
+      "url": "https://www.cubicyardhub.com/topsoil-calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All modern browsers",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.cubicyardhub.com/topsoil-calculator#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cubicyardhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Topsoil Calculator",
+          "item": "https://www.cubicyardhub.com/topsoil-calculator"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.cubicyardhub.com/topsoil-calculator#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much topsoil do I need for 1,000 square feet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 2 inches deep, 1,000 square feet needs about 6.2 cubic yards before settling; at 4 inches, about 12.3 cubic yards; at 6 inches, about 18.5 cubic yards. Add your settling allowance on top \u2014 the calculator above does that when you pick one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How deep should topsoil be for a new lawn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A common target is 4 to 6 inches of good topsoil under new seed or sod, less if you're improving soil that's already decent. For topdressing an existing lawn, a quarter to half an inch is typical, because burying grass deeper than that can smother it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the calculator add a settling allowance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Loose screened topsoil arrives fluffed up, then rain and foot traffic pack it down, so the finished depth ends up thinner than what you spread. A 10% to 15% allowance is a reasonable starting point for lawns and beds; deep raised beds often settle more in the first season, which is why 20% is an option here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bags of topsoil make a cubic yard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the bag: 36 bags at 0.75 cubic feet, 27 bags at 1 cubic foot, 18 bags at 1.5 cubic feet, or 13.5 bags at 2 cubic feet. Always divide 27 by the volume printed on the label, because bag sizes vary a lot between brands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I buy topsoil in bulk or in bags?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bags usually win for patching and very small beds. Once you pass roughly half a cubic yard, delivered bulk usually becomes cheaper in total, and past a full yard it isn't close. Our bulk vs bagged guide works through the breakeven with checked prices, and you can re-run it with your local delivery fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is topsoil the same as fill dirt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Topsoil is the screened, organic top layer plants grow in. Fill dirt is subsoil used to raise grade or fill holes, and it's often clay-heavy with rocks and roots in it. If you're building up a low area, use fill underneath and save the topsoil for the top 4 to 6 inches."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="header-container">
+      <a href="/" class="brand-logo" aria-label="Cubic Yard Hub Home">
+        <img src="/logo.svg" alt="CubicYardHub.com — Universal Material & Takeoff Engine" class="site-logo" width="220" height="44">
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <nav class="nav-links">
+        <a href="/" class="">Home</a>
+        <a href="mulch-calculator" class="">Mulch</a>
+        <a href="gravel-calculator" class="">Gravel</a>
+        <a href="topsoil-calculator" class="active">Topsoil</a>
+        <a href="concrete-calculator" class="">Concrete</a>
+        <a href="yards-to-tons" class="">Yards to Tons</a>
+      <a href="about">About</a>
+        <a href="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="main-wrapper">
+    <section class="hero-banner">
+      <div class="hero-pill">
+        <span>&bull;</span>
+        <span>Lawns &amp; Garden Beds</span>
+      </div>
+      <h1 class="hero-title">Topsoil Calculator</h1>
+      <p class="hero-subtitle">Work out how much topsoil your lawn, bed or raised planter needs — cubic yards, bags and weight, with an allowance for settling.</p>
+    </section>
+
+    
+        <div class="calc-grid">
+          <!-- Input Controls Card -->
+          <div class="calc-card">
+            <div class="card-header">
+              <h2 class="card-title">Project Dimensions</h2>
+              <span style="font-size: 0.75rem; font-weight: 700; color: #64748b; background: #f1f5f9; padding: 0.2rem 0.5rem; border-radius: 6px;">Live Auto-Calculation</span>
+            </div>
+
+            <!-- Shape Selector Tabs -->
+            <div class="form-group">
+              <label class="form-label">Area Shape</label>
+              <div class="shape-tabs">
+                <button type="button" class="shape-btn active" data-shape="rectangle">Rectangle / Square</button>
+                <button type="button" class="shape-btn" data-shape="circle">Circle / Round</button>
+                <button type="button" class="shape-btn" data-shape="triangle">Triangle</button>
+                <button type="button" class="shape-btn" data-shape="border">Border / Ring</button>
+              </div>
+              <input type="hidden" id="calc-shape" value="rectangle">
+            </div>
+
+            <!-- Rectangle Inputs -->
+            <div id="fields-rectangle">
+              <div class="form-group">
+                <label for="input-length" class="form-label">
+                  <span>Length (Feet)</span>
+                  <span style="color: #94a3b8; font-weight: 500;">e.g. 20</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-length" class="form-input" min="0.1" step="0.5" value="20">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="input-width" class="form-label">
+                  <span>Width (Feet)</span>
+                  <span style="color: #94a3b8; font-weight: 500;">e.g. 10</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-width" class="form-input" min="0.1" step="0.5" value="10">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Circle Inputs -->
+            <div id="fields-circle" style="display: none;">
+              <div class="form-group">
+                <label for="input-diameter" class="form-label">
+                  <span>Diameter (Feet)</span>
+                  <span style="color: #94a3b8; font-weight: 500;">e.g. 12</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-diameter" class="form-input" min="0.1" step="0.5" value="12">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Triangle Inputs -->
+            <div id="fields-triangle" style="display: none;">
+              <div class="form-group">
+                <label for="input-base" class="form-label">
+                  <span>Base Length (Feet)</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-base" class="form-input" min="0.1" step="0.5" value="15">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="input-height" class="form-label">
+                  <span>Height / Perpendicular (Feet)</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-height" class="form-input" min="0.1" step="0.5" value="10">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Border / Ring Inputs -->
+            <div id="fields-border" style="display: none;">
+              <div class="form-group">
+                <label for="input-outer-diameter" class="form-label">
+                  <span>Outer Diameter (Feet)</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-outer-diameter" class="form-input" min="0.1" step="0.5" value="16">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="input-inner-diameter" class="form-label">
+                  <span>Inner Diameter (Feet)</span>
+                </label>
+                <div class="input-row">
+                  <input type="number" id="input-inner-diameter" class="form-input" min="0.1" step="0.5" value="10">
+                  <span class="unit-addon">ft</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depth Input -->
+            <div class="form-group">
+              <label for="input-depth" class="form-label">
+                <span>Depth / Thickness (Inches)</span>
+                <span style="color: var(--secondary); font-weight: 700;">New lawn: 4"-6"</span>
+              </label>
+              <div class="input-row">
+                <input type="number" id="input-depth" class="form-input" min="0.25" max="72" step="0.25" value="4">
+                <span class="unit-addon">in</span>
+              </div>
+              <p style="font-size: 0.725rem; color: #64748b; margin-top: 0.25rem;">
+                Typical depths: topdressing a lawn (0.25"-0.5"), improving beds (2"-3"), new lawn (4"-6"), raised bed fill (12"+).
+              </p>
+            </div>
+
+            <!-- Material Density & Compaction -->
+            <div class="form-group">
+              <label for="calc-material" class="form-label">Material Type & Density</label>
+              <select id="calc-material" class="form-select">
+                <option value="topsoil" selected>Screened Topsoil / Garden Loam (1.15 tons/yd³, estimate)</option>
+                <option value="dirt">Fill Dirt / Clay Mix — underlayer only (1.25 tons/yd³, estimate)</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+              <div>
+                <label for="calc-waste" class="form-label">Settling Allowance</label>
+                <select id="calc-waste" class="form-select">
+                  <option value="0">0% (Exact Net Volume)</option>
+                  <option value="10">10% (Light Settling)</option>
+                  <option value="15" selected>15% (Typical Loose Topsoil)</option>
+                  <option value="20">20% (Deep Beds, First Season)</option>
+                </select>
+              </div>
+              <div>
+                <label for="calc-price" class="form-label">Price per Yard ($)</label>
+                <input type="number" id="calc-price" class="form-input" min="0" step="5" placeholder="Optional (e.g. 45)">
+              </div>
+            </div>
+          </div>
+
+          <!-- Results Pane -->
+          <div class="results-card">
+            <!-- Main Hero Result -->
+            <div class="hero-result-box">
+              <div class="hero-result-label">Total Volume Required</div>
+              <div class="hero-result-value"><span id="out-cubic-yards">0.00</span> <span class="hero-result-unit">yd³</span></div>
+              <p style="font-size: 0.8rem; color: #475569; font-weight: 600;">Cubic Yards (with settling allowance)</p>
+            </div>
+
+            <!-- Secondary Measurement Grid -->
+            <div class="secondary-results">
+              <div class="stat-tile">
+                <div class="stat-tile-label">Cubic Feet</div>
+                <div class="stat-tile-value"><span id="out-cubic-feet">0.0</span> ft³</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-tile-label">Surface Area</div>
+                <div class="stat-tile-value"><span id="out-square-feet">0.0</span> sq ft</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-tile-label">Weight (US Tons)</div>
+                <div class="stat-tile-value" style="color: var(--primary);"><span id="out-tons">0.00</span> Tons</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-tile-label">Weight (Lbs)</div>
+                <div class="stat-tile-value"><span id="out-lbs">0</span> lbs</div>
+              </div>
+            </div>
+
+            <!-- Bag Equivalent Breakdown -->
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1rem;">
+              <div style="font-size: 0.75rem; font-weight: 800; color: #1e293b; text-transform: uppercase; margin-bottom: 0.5rem;">
+                Topsoil Bag Equivalents (Rounded Up)
+              </div>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 0.8rem;">
+                <div><strong>0.75 cu. ft. Bags:</strong> <span id="out-bags-075" style="color: #0f172a; font-family: var(--font-mono); font-weight: 700;">0</span> bags</div>
+                <div><strong>1.0 cu. ft. Bags:</strong> <span id="out-bags-1" style="color: #0f172a; font-family: var(--font-mono); font-weight: 700;">0</span> bags</div>
+                <div><strong>1.5 cu. ft. Bags:</strong> <span id="out-bags-15" style="color: #0f172a; font-family: var(--font-mono); font-weight: 700;">0</span> bags</div>
+                <div><strong>2.0 cu. ft. Bags:</strong> <span id="out-bags-2" style="color: #0f172a; font-family: var(--font-mono); font-weight: 700;">0</span> bags</div>
+              </div>
+            </div>
+
+            <!-- Estimated Cost -->
+            <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; background: #f1f5f9; border-radius: 8px; font-weight: 700;">
+              <span style="font-size: 0.825rem; color: #475569;">Estimated Material Cost:</span>
+              <span id="out-cost" style="font-size: 1.15rem; color: var(--accent-green); font-family: var(--font-mono);">--</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="editorial-section">
+          <h2>How the Topsoil Calculator Works</h2>
+          <p>
+            The calculator turns your area and your finished depth into volume, then adds the settling allowance you chose. That last step is what makes a topsoil estimate different from a gravel or concrete one: screened soil is delivered loose and fluffed up, and it packs down after the first few rains. If you order the exact net volume, you usually finish thinner than you planned.
+          </p>
+          <div class="formula-box">
+            <div class="formula-label">Topsoil Formula</div>
+            <div>Cubic Yards = (Area [sq ft] &times; (Depth [inches] &divide; 12) &divide; 27) &times; (1 + Settling %)</div>
+          </div>
+          <p>
+            <strong>Worked example:</strong> a new lawn area of <strong>20 feet by 10 feet</strong> at <strong>4 inches</strong> of topsoil, with a 15% settling allowance.
+          </p>
+          <ol style="margin-left: 1.5rem; margin-bottom: 1rem; color: #334155; font-size: 0.9rem; line-height: 1.8;">
+            <li>Area: <code>20 ft &times; 10 ft = 200 sq. ft.</code></li>
+            <li>Net volume: <code>200 &times; (4 &divide; 12) = 66.67 cu. ft. = 2.47 cu. yd.</code></li>
+            <li>Add 15% for settling: <code>2.47 &times; 1.15 = 2.84 cu. yd.</code></li>
+            <li>In bags, that's about <code>77 &times; 1 cu. ft. bags</code> — which is exactly why a job this size is normally a bulk delivery, not a car full of bags.</li>
+          </ol>
+          <p>Weight uses 1.15 tons per cubic yard for screened topsoil. Treat that as an estimate, because moisture moves it a lot: dry screened soil can run closer to 1.05 tons a yard, while wet loam can reach 1.25 tons or more. If your supplier sells by the ton, ask which figure they use.</p>
+        </div>
+
+        <div class="editorial-section">
+          <h2>How Deep Should the Topsoil Be?</h2>
+          <p>Depth is the input that changes your order most, and it's also the one people guess at. These are common starting points, not rules — your existing soil decides the rest.</p>
+          <div class="data-table-wrapper">
+            <table class="data-table">
+              <thead><tr><th>Job</th><th>Typical Depth</th><th>Coverage per 1 Cubic Yard</th><th>Notes</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Topdressing a lawn</strong></td><td>0.25"–0.5"</td><td>648–1,296 sq. ft.</td><td>Thin is the point. Burying grass deeper can smother it.</td></tr>
+                <tr><td><strong>Refreshing garden beds</strong></td><td>2"–3"</td><td>108–162 sq. ft.</td><td>Often blended with compost rather than laid pure.</td></tr>
+                <tr><td><strong>New lawn, seed or sod</strong></td><td>4"–6"</td><td>54–81 sq. ft.</td><td>The usual target where the existing soil is poor.</td></tr>
+                <tr><td><strong>Raised bed, top layer</strong></td><td>8"–12"</td><td>27–40.5 sq. ft.</td><td>Cheaper fill can go underneath; roots live in this part.</td></tr>
+                <tr><td><strong>Filling a low spot</strong></td><td>Measure it</td><td>Varies</td><td>Deep holes want <a href="/dirt-calculator">fill dirt</a> first, topsoil on top.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Coverage figures are net volume, before settling. The calculator's allowance is already on top of them, so don't add it twice.</p>
+        </div>
+
+        <div class="editorial-section">
+          <h2>Bags or Bulk? Let the Volume Decide</h2>
+          <p>Bagged topsoil is priced for convenience, and the bags are small. One cubic yard is 36 bags at 0.75 cubic feet, 27 at 1 cubic foot, or 18 at 1.5 cubic feet — so the bag count climbs fast, and so does the total.</p>
+          <p>As a rough guide, bags make sense for patching, planters and a single small bed. Once the calculator shows you more than about half a cubic yard, price a delivered bulk load before you commit; past a full yard, bulk is normally the clear buy. We worked through the real breakeven, delivery fees included, in <a href="/bulk-vs-bagged-breakeven">Bulk vs Bagged: Which Is Cheaper for Mulch, Gravel and Topsoil?</a> — including why bagged topsoil pricing varies so much between brands that you should check the label before trusting any rule of thumb.</p>
+          <p>Two practical checks before ordering bulk: look at the pile first if you can, because screened topsoil from a good yard is a different product from unscreened fill, and decide where the load will be tipped. A pile on the driveway needs moving that weekend, while bags can go straight to a fenced back garden.</p>
+        </div>
+
+        <div class="editorial-section">
+          <h2>Raised Beds Need a Little More Thought</h2>
+          <p>A raised bed isn't usually filled with pure topsoil from bottom to top. Most gardeners use cheaper material or woody fill low down, then a growing mix in the top layer where the roots actually are, and the whole bed settles noticeably in its first season. That's why this calculator offers a 20% allowance.</p>
+          <p>If you're filling the common 4 by 8 foot bed, our <a href="/how-much-topsoil-for-raised-bed-4x8">raised-bed guide</a> works that exact case with a 60/30/10 mix, so you can see how much of the volume should be topsoil at all. Use the calculator above for any other size or shape, including circles and borders.</p>
+        </div>
+
+        <div class="editorial-section">
+          <h2>Frequently Asked Questions About Topsoil</h2>
+          <div class="faq-grid">
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>How much topsoil do I need for 1,000 square feet?</span>
+                <span style="font-size: 1.25rem; font-weight: 400;">&plus;</span>
+              </button>
+              <div class="faq-answer">
+                <p>At 2 inches deep, 1,000 square feet needs about 6.2 cubic yards before settling; at 4 inches, about 12.3 cubic yards; at 6 inches, about 18.5 cubic yards. Add your settling allowance on top — the calculator above does that when you pick one.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>How deep should topsoil be for a new lawn?</span>
+                <span style="font-size: 1.25rem; font-weight: 400;">&plus;</span>
+              </button>
+              <div class="faq-answer">
+                <p>A common target is 4 to 6 inches of good topsoil under new seed or sod, less if you're improving soil that's already decent. For topdressing an existing lawn, a quarter to half an inch is typical, because burying grass deeper than that can smother it.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Why does the calculator add a settling allowance?</span>
+                <span style="font-size: 1.25rem; font-weight: 400;">&plus;</span>
+              </button>
+              <div class="faq-answer">
+                <p>Loose screened topsoil arrives fluffed up, then rain and foot traffic pack it down, so the finished depth ends up thinner than what you spread. A 10% to 15% allowance is a reasonable starting point for lawns and beds; deep raised beds often settle more in the first season, which is why 20% is an option here.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>How many bags of topsoil make a cubic yard?</span>
+                <span style="font-size: 1.25rem; font-weight: 400;">&plus;</span>
+              </button>
+              <div class="faq-answer">
+                <p>It depends on the bag: 36 bags at 0.75 cubic feet, 27 bags at 1 cubic foot, 18 bags at 1.5 cubic feet, or 13.5 bags at 2 cubic feet. Always divide 27 by the volume printed on the label, because bag sizes vary a lot between brands.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Should I buy topsoil in bulk or in bags?</span>
+                <span style="font-size: 1.25rem; font-weight: 400;">&plus;</span>
+              </button>
+              <div class="faq-answer">
+                <p>Bags usually win for patching and very small beds. Once you pass roughly half a cubic yard, delivered bulk usually becomes cheaper in total, and past a full yard it isn't close. Our bulk vs bagged guide works through the breakeven with checked prices, and you can re-run it with your local delivery fee.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Is topsoil the same as fill dirt?</span>
+                <span style="font-size: 1.25rem; font-weight: 400;">&plus;</span>
+              </button>
+              <div class="faq-answer">
+                <p>No. Topsoil is the screened, organic top layer plants grow in. Fill dirt is subsoil used to raise grade or fill holes, and it's often clay-heavy with rocks and roots in it. If you're building up a low area, use fill underneath and save the topsoil for the top 4 to 6 inches.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="editorial-section">
+          <p>Related tools: the <a href="/dirt-calculator">dirt calculator</a> for fill and grading, the <a href="/bag-calculator">bag calculator</a> for any bag size, the <a href="/cost-calculator">cost calculator</a> to price your volume with local figures, and <a href="/yards-to-tons">yards to tons</a> if your supplier sells by weight.</p>
+        </div>
+        
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Popular Calculators</h4>
+        <ul>
+          <li><a href="/">Cubic Yard Calculator</a></li>
+          <li><a href="mulch-calculator">Mulch Calculator</a></li>
+          <li><a href="gravel-calculator">Gravel Calculator</a></li>
+          <li><a href="dirt-calculator">Dirt & Topsoil Calculator</a></li>
+          <li><a href="topsoil-calculator">Topsoil Calculator</a></li>
+          <li><a href="sand-calculator">Sand Calculator</a></li>
+          <li><a href="concrete-calculator">Concrete Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Construction & Driveways</h4>
+        <ul>
+          <li><a href="slab-calculator">Concrete Slab Calculator</a></li>
+          <li><a href="footing-calculator">Footing & Sonotube Calculator</a></li>
+          <li><a href="driveway-calculator">Driveway Material Calculator</a></li>
+          <li><a href="asphalt-driveway-cost">Asphalt Driveway Cost</a></li>
+          <li><a href="concrete-block-calculator">CMU Block Calculator</a></li>
+          <li><a href="fence-post-calculator">Fence Post Concrete</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Conversions & Weight</h4>
+        <ul>
+          <li><a href="yards-to-tons">Yards to Tons Calculator</a></li>
+          <li><a href="bag-calculator">Bags to Cubic Yards</a></li>
+          <li><a href="converters/cubic-feet-to-cubic-yards">Cubic Feet to Yards</a></li>
+          <li><a href="converters/square-feet-to-cubic-yards">Square Feet to Yards</a></li>
+          <li><a href="cost-calculator">Material Cost Estimator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company & Legal</h4>
+        <ul>
+          <li><a href="about">About Cubic Yard Hub</a></li>
+          <li><a href="contact">Contact Research Team</a></li>
+          <li><a href="privacy">Privacy Policy</a></li>
+          <li><a href="terms">Terms of Service</a></li>
+          <li><a href="disclaimer">Calculation Disclaimer</a></li>
+          <li><a href="sitemap">HTML Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 CubicYardHub.com. All rights reserved. Zero server-side data storage.</div>
+      <div>Standard ASTM C29 Density References &middot; 1 yd³ = 27 ft³</div>
+    </div>
+  </footer>
+
+
+  <script src="js/calculator.js"></script>
+  <script>
+    // Topsoil bag sizes: shared engine reports cubic feet, bags are rounded up per label size.
+    function updateTopsoilBags() {
+      var cuFt = parseFloat(document.getElementById('out-cubic-feet')?.textContent || 0);
+      [['out-bags-075', 0.75], ['out-bags-1', 1], ['out-bags-15', 1.5], ['out-bags-2', 2]].forEach(function (pair) {
+        var el = document.getElementById(pair[0]);
+        if (el) el.textContent = (cuFt > 0 ? Math.ceil(cuFt / pair[1]) : 0).toLocaleString();
+      });
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      updateTopsoilBags();
+      document.querySelectorAll('.form-input, .form-select, .shape-btn').forEach(function (el) {
+        el.addEventListener('input', updateTopsoilBags);
+        el.addEventListener('change', updateTopsoilBags);
+        el.addEventListener('click', function () { setTimeout(updateTopsoilBags, 0); });
+      });
+    });
+  </script>
+</body>
+</html>
